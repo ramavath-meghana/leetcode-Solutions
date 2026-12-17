@@ -5,7 +5,7 @@
 #         self.next = next
 class Solution(object):
     def mergeTwoLists(self, list1, list2):
-        dum = ListNode()
+        dum = ListNode(-1) # here -1 points to head 
         curr = dum 
 
         while list1 and list2:
